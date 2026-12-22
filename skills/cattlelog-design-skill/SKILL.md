@@ -5,11 +5,11 @@ description: "Design system, UI/UX guidelines, and aesthetics for the Davis Catt
 
 # Cattlelog Design Skill
 
-Build deterministic, highly accessible, and visually stunning UI components for the Davis Cattlelog web app. This system strictly prohibits the hallucination of pixel values, colors, or animations.
+Build accessible UI for the Davis Cattlelog web app using only documented tokens, sizes and motion. A good result passes `cattlelog-design-audit` with no errors and meets the Output Checklist. Change only what was asked; list other violations you notice at the end and leave them alone.
 
 ## Mandatory Rules
 
-These address the most common causes of visual inconsistency and layout breakages. Violating any of these produces a rejected build.
+These prevent the most common visual inconsistencies and layout breakages. They apply to all new and changed UI.
 
 #### 1. Colors: Never use raw hex codes or generic palette classes
 Do not use raw colors like `#6DAEDF` or generic Tailwind classes like `blue-500` from Tailwind's default palette. Use the Cattlelog tokens in `design.md` (e.g. `blue-700`, `black-1000`, `surface-1`, `ge-ah`).
@@ -98,7 +98,7 @@ For detailed patterns, read the matching section file (index: `references/DESIGN
 
 ## Output Checklist
 
-Verify EVERY item before delivering UI code:
+Run the audit on the files you changed, fix what it reports, then go through this list once before delivering:
 
 - [ ] Only Cattlelog tokens: no raw hexes, no generic Tailwind palette classes, no dark-mode code.
 - [ ] Any off-token Figma value was flagged, not guessed.
